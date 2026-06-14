@@ -1,0 +1,64 @@
+/* ============================================================
+   BLOQUE 1: FOTO DE PERFIL Y DATOS PERSONALES
+   ============================================================ */
+.foto-perfil {
+    border-radius: 50%;
+    border: 5px solid #f4a261;
+    box-shadow: 0 10px 20px rgba(0,0,0,0.1);
+    width: 180px;
+    height: 180px;
+    object-fit: cover;
+}
+
+.dato-personal {
+    background: #fff7e6;
+    display: inline-block;
+    padding: 8px 20px;
+    border-radius: 40px;
+    margin: 8px;
+    font-weight: bold;
+}
+
+/* ============================================================
+   BLOQUE 2: TABLA HISTORIAL DE COMPRAS
+   ============================================================ */
+.tabla-historial {
+    border-collapse: separate;
+    border-spacing: 0 12px;
+    width: 90%;
+    margin: 20px auto;
+}
+.tabla-historial td, .tabla-historial th {
+    background: white;
+    padding: 12px;
+    border-radius: 15px;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.05);
+}
+
+/* ============================================================
+   BLOQUE 3: FORMULARIO EDITAR PERFIL
+   ============================================================ */
+.form-editar {
+    background: #f9f9ff;
+    border-radius: 35px;
+    max-width: 500px;
+    margin: 20px auto;
+    padding: 20px;
+}
+
+.form-cerrar-sesion {
+    background: #f9f9ff;
+    border-radius: 35px;
+    max-width: 500px;
+    margin: 20px auto;
+    padding: 20px;
+}
+
+/* ============================================================
+   BLOQUE 4: RECOMENDACIONES PERSONALIZADAS
+   ============================================================ */
+.recomendacion-item {
+    display: inline-block;
+    margin: 15px;
+    text-align: center;
+}

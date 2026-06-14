@@ -1,0 +1,304 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Catálogo - Yalk TechStore</title>
+    <link rel="stylesheet" href="../../css/general.css">
+    <link rel="stylesheet" href="../../css/catalogo.css">
+    <link rel="icon" href="../../iconos/onlineshopping.ico" type="image/x-ico">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+
+<body style="font-family: cursive; background-color: azure;">
+
+    <header style="text-align: center;">
+
+        <table>
+            <tr>
+
+                <td>
+                    <img  class="logo" title="logo Yalk" src="../../img/logoYalk.jpg" alt="Logo Yalk TechStore" width="100">
+                </td>
+
+                <td>
+                    <h1>Catálogo de Productos</h1>
+
+                    <p>
+                        Explora nuestra colección de tecnología y bienestar digital
+                    </p>
+                </td>
+
+            </tr>
+        </table>
+
+
+
+    </header>
+
+    <nav style="text-align: center;">
+        <i class="fa-solid fa-house"></i>
+        <a href="../home/index.html">Inicio</a>-
+        <i class="fa-solid fa-book"></i>
+        <a href="../catalogos/catalogo.html">Catálogo</a>-
+        <i class="fa-solid fa-circle-info"></i>
+        <a href="../detalles/detalles.html">Detalles</a>-
+        <i class="fa-solid fa-cart-shopping"></i>
+        <a href="../checkout/checkout.html">Checkout</a>-
+        <i class="fa-solid fa-circle-user"></i>
+        <a href="../perfiles/perfil.html">Perfil</a>
+
+    </nav>
+
+
+    <section id="seccion-buscador">
+
+        <h2>
+            <i class="fa-solid fa-magnifying-glass"></i>
+            Buscar Productos
+        </h2>
+
+        <form class="formulario-busqueda" method="get" action="/pages/catalogos/catalogo.html">
+
+            <input  class="input-busqueda" title="Buscar Producto" name="Producto" type="text" placeholder="Buscar producto"
+                style="border-color: rgba(248, 244, 9, 0.851) ;  ">
+
+            <button class="btn-buscar" title="Boton Buscar" type="submit">
+                <i class="fa-solid fa-magnifying-glass"></i> Buscar
+            </button>
+
+        </form>
+
+    </section>
+
+    <br>
+
+    <section id="seccion-filtros" style="text-align: center;">
+
+        <h2>
+            <i class="fa-solid fa-filter"></i>
+            Filtros Inteligentes
+        </h2>
+
+        <form class="formulario-busqueda" method="get" action="/pages/catalogos/catalogo.html">
+
+            <label title="Categoria">Categoría:</label>
+
+            <select title="Categoria" name="Categoria" style="border-color: rgba(248, 244, 9, 0.851);">
+
+                <option>Laptops</option>
+                <option>Accesorios</option>
+                <option>Audio</option>
+                <option>Monitores</option>
+
+            </select>
+
+            <br><br>
+
+            <label>Precio:</label>
+
+            <select title="Precio" name="Precio" style="border-color: rgba(248, 244, 9, 0.851);">
+
+                <option>$0 - $100</option>
+                <option>$100 - $500</option>
+                <option>$500 - $1000</option>
+
+            </select>
+
+            <br><br>
+
+            <button  class="btn-filtrar" title="Boton de Filtrar" type="submit">
+                <i class="fa-solid fa-filter"></i> Filtrar
+            </button>
+        </form>
+
+    </section>
+
+    <hr>
+
+    <section>
+
+        <h2>
+            <i class="fa-solid fa-laptop"></i>
+            Productos Tecnológicos
+        </h2>
+
+        <table class="tabla-productos" border="0" style="margin: auto;">
+
+            <tr>
+
+                <th>Imagen</th>
+                <th>Producto</th>
+                <th>Precio</th>
+                <th>Categoría</th>
+                <th>Disponibilidad</th>
+
+            </tr>
+
+            <tr>
+
+                <td>
+                    <img title="laptop" src="../../img/laptopErgonomica.jpg" width="150" height="150">
+                </td>
+
+                <td>
+                    Laptop Gamer
+                    <br>
+                    Alto rendimiento y comodidad
+                </td>
+
+                <td>$900</td>
+
+                <td>Laptops</td>
+
+                <td>Disponible</td>
+
+                <td>
+                    <button class="btn-carrito" title="Agregar a carrito" type="submit">
+                        <i class="fa-solid fa-cart-shopping"></i> Agregar al carrito
+                    </button>
+                </td>
+
+            </tr>
+
+            <td>
+                <img title="Monitor" src="../../img/Monitor.jpg" width="150" height="150">
+            </td>
+
+            <td>Monitor LED</td>
+            <td>$300</td>
+            <td>Monitores</td>
+            <td>Disponible</td>
+            <td>
+                <button class="btn-carrito" title="Agregar a carrito" type="submit">
+                    <i class="fa-solid fa-cart-shopping"></i> Agregar al carrito
+                </button>
+            </td>
+            </tr>
+
+            <tr>
+
+                <td>
+                    <img title="Mouse" src="../../img/Mouse.jpg" width="150" height="150">
+                </td>
+
+                <td>Mouse RGB</td>
+                <td>$40</td>
+                <td>Accesorios</td>
+                <td>Disponible</td>
+                <td>
+                    <button class="btn-carrito" title="Agregar a carrito" type="submit">
+                        <i class="fa-solid fa-cart-shopping"></i> Agregar al carrito
+                    </button>
+                </td>
+            </tr>
+
+            <tr>
+
+                <td>
+                    <img title="Audifonos" src="../../img/Audifonos.jpg" width="150" height="150">
+                </td>
+
+                <td>Audífonos</td>
+                <td>$80</td>
+                <td>Audio</td>
+                <td>Disponible</td>
+                <td>
+                    <button class="btn-carrito" title="Agregar a carrito" type="submit">
+                        <i class="fa-solid fa-cart-shopping"></i> Agregar al carrito
+                    </button>
+                </td>
+            </tr>
+
+        </table>
+
+    </section>
+
+    <hr>
+
+    <section style="text-align: center;">
+
+        <h2>
+            <i class="fa-solid fa-tag"></i>
+            Ofertas Especiales
+        </h2>
+
+        <ul class="lista-ofertas" type="none">
+
+            <li>
+                Laptop Gamer con 15% de descuento
+            </li>
+
+            <br>
+
+            <li>
+                Compra audífonos y recibe envío gratis
+            </li>
+
+            <br>
+
+            <li>
+                Monitores con protección visual en promoción
+            </li>
+
+        </ul>
+
+    </section>
+
+    <hr>
+
+    <section>
+
+        <h2>
+            <i class="fa-solid fa-award"></i>
+            Beneficios de Nuestros Productos
+        </h2>
+
+        <ul class="lista-beneficios">
+
+            <li>Diseño ergonómico</li>
+            <li>Protección visual</li>
+            <li>Tecnología moderna</li>
+            <li>Mayor comodidad</li>
+            <li>Alta calidad</li>
+
+        </ul>
+
+    </section>
+<hr>
+
+<section id="galeria-productos">
+
+    <h2>
+        <i class="fa-solid fa-images"></i>
+        Galería de Productos
+    </h2>
+
+    <div class="galeria-grid">
+
+        <img src="../../img/laptopErgonomica.jpg" alt="Laptop Gamer">
+
+        <img src="../../img/Monitor.jpg" alt="Monitor">
+
+        <img src="../../img/Mouse.jpg" alt="Mouse">
+
+        <img src="../../img/Audifonos.jpg" alt="Audifonos">
+
+    </div>
+
+</section>
+    <hr>
+
+    <footer>
+
+        <p>&copy; Yalk TechStore 2026</p>
+
+        <p>&bull; Creado por Klay Manzanillas</p>
+
+        <p>&raquo; Catálogo oficial de productos tecnológicos</p>
+
+    </footer>
+
+</body>
+
+</html>

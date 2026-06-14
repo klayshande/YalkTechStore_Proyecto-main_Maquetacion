@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Login - Yalk TechStore</title>
+    <link rel="stylesheet" href="/css/general.css">
+    <link rel="stylesheet" href="/css/login.css">
+
+    <link rel="icon" href="/iconos/user.ico" type="image/x-icon">
+
+    <link rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+
+<body style="font-family: cursive; background-color: azure; text-align: center;">
+    <section>
+
+        <header style="display: flex; flex-direction: column; align-items: center;">
+            <img src="/img/logoYalk.jpg"
+                 alt="Logo Yalk TechStore"
+                 width="120">
+
+            <h1>Iniciar Sesión</h1>
+
+            <p>Accede a tu cuenta de Yalk TechStore</p>
+        </header>
+
+        <hr>
+
+        <!-- Formulario con clases específicas -->
+        <form class="form-login" method="post" action="/pages/home/index.html">
+
+            <label for="correo">Correo:</label>
+            <br>
+
+            <input class="input-login"
+                   type="email"
+                   id="correo"
+                   name="correo"
+                   required>
+
+            <br><br>
+
+            <label for="password">Contraseña:</label>
+            <br>
+
+            <input class="input-login"
+                   type="password"
+                   id="password"
+                   name="password"
+                   required>
+
+            <br><br>
+
+            <button class="btn-ingresar" type="submit">
+                <i class="fa-solid fa-user"></i> Ingresar
+            </button>
+
+        </form>
+
+        <br>
+
+        <!-- Sección única para la animación -->
+        <section id="animacion-login">
+            <iframe src="../img/welcome.gif"
+                    width="400"
+                    height="250"
+                    title="Animación Login">
+            </iframe>
+        </section>
+
+    </section>
+
+    <!-- Pie de página -->
+    <footer id="footer-login">
+
+        <p>&copy; 2026 Yalk TechStore</p>
+
+        <address class="info-footer">
+
+            <p>&bull; Desarrollado por el equipo de Yalk TechStore</p>
+
+            <p>
+                &#64; Contacto:
+                <a href="mailto:info@yalktechstore.com">
+                    info@yalktechstore.com
+                </a>
+            </p>
+
+            <p>&raquo; Creado por Klay Manzanillas</p>
+
+        </address>
+
+    </footer>
+
+</body>
+
+</html>

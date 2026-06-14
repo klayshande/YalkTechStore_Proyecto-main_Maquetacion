@@ -1,0 +1,129 @@
+/* ============================================================
+   BLOQUE 1: BUSCADOR Y FILTROS
+   ============================================================ */
+#seccion-buscador {
+    background: #fff7e6;
+    border-radius: 50px;
+    padding: 20px;
+    margin: 20px 0;
+}
+
+.formulario-busqueda {
+    background: transparent;
+    box-shadow: none;
+    display: flex;
+    gap: 15px;
+    justify-content: center;
+    flex-wrap: wrap;
+}
+
+.input-busqueda {
+    width: 50%;
+    border-radius: 60px;
+    border: 2px solid #f4a261;
+    padding: 12px 20px;
+    font-size: 1rem;
+}
+
+.btn-buscar, .btn-filtrar {
+    background: #f4a261;
+    border: none;
+    border-radius: 60px;
+    padding: 12px 30px;
+    color: white;
+    font-weight: bold;
+    cursor: pointer;
+    transition: background 0.2s;
+}
+
+.btn-buscar:hover, .btn-filtrar:hover {
+    background: #e67e22;
+}
+
+/* ============================================================
+   BLOQUE 2: TABLA DE PRODUCTOS MEJORADA
+   ============================================================ */
+.tabla-productos {
+    width: 100%;
+    border-collapse: separate;
+    border-spacing: 0 20px;
+    margin: 20px 0;
+}
+
+.tabla-productos th {
+    background: #2c3e50;
+    color: white;
+    padding: 15px;
+    border-radius: 20px 20px 0 0;
+    font-size: 1.1rem;
+}
+
+.tabla-productos td {
+    background: #ffffff;
+    padding: 20px;
+    border-radius: 20px;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.05);
+    transition: all 0.2s;
+}
+
+.tabla-productos tr:hover td {
+    background: #fef9e6;
+    transform: scale(1.01);
+}
+
+/* Botón agregar al carrito dentro de tabla */
+.btn-carrito {
+    background: #2ecc71;
+    border-radius: 40px;
+    padding: 8px 18px;
+    color: white;
+    border: none;
+    cursor: pointer;
+    font-weight: bold;
+}
+.btn-carrito:hover {
+    background: #27ae60;
+}
+
+/* ============================================================
+   BLOQUE 3: OFERTAS Y BENEFICIOS
+   ============================================================ */
+.lista-ofertas {
+    background: #ffe8d9;
+    padding: 20px;
+    border-radius: 35px;
+}
+
+.lista-beneficios {
+    background: #d9f0ec;
+    padding: 20px;
+    border-radius: 35px;
+}
+/* ============================================================
+   BLOQUE 4: GALERÍA GRID
+   ============================================================ */
+
+#galeria-productos{
+    background: #f8fbff;
+    padding: 30px;
+    margin: 30px 0;
+    border-radius: 30px;
+}
+
+.galeria-grid{
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+}
+
+.galeria-grid img{
+    width: 100%;
+    height: 220px;
+    object-fit: cover;
+    border-radius: 20px;
+    border: 3px solid #7FDBFF;
+}
+
+.galeria-grid img:hover{
+    transform: scale(1.05);
+}

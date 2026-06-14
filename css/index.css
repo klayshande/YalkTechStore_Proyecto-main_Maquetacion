@@ -1,0 +1,96 @@
+/* ============================================================
+   BLOQUE 1: PRODUCTOS DESTACADOS
+   ============================================================ */
+#productos-destacados {
+    background: linear-gradient(135deg, #e0f7fa 0%, #ffffff 100%);
+    border-radius: 40px;
+    padding: 30px 20px;
+    margin: 40px auto;
+    box-shadow: 0 15px 30px rgba(0,0,0,0.05);
+    text-align: center;
+}
+
+.lista-tarjetas {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 30px;
+    list-style: none;
+    padding: 0;
+}
+
+.tarjeta-producto {
+    background: white;
+    border-radius: 28px;
+    padding: 20px;
+    width: 280px;
+    transition: all 0.3s ease;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.08);
+    border: 1px solid #e2e8f0;
+}
+
+.tarjeta-producto:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 20px 35px rgba(0,0,0,0.12);
+    border-color: #7FDBFF;
+}
+
+.img-tarjeta {
+    border-radius: 20px;
+    border: 3px solid #ffd966;
+    transition: transform 0.2s;
+}
+
+.img-tarjeta:hover {
+    transform: scale(1.02);
+}
+
+.descripcion-corta {
+    font-size: 0.95rem;
+    color: #2c3e50;
+    margin: 12px 0;
+}
+
+.barra-progreso {
+    width: 80%;
+    height: 10px;
+    border-radius: 5px;
+    accent-color: #33dd2a;
+    text-align: left;
+}
+.span {
+    font-weight: bold;
+    color: #093843;
+    margin-top: 0;
+}
+/* ============================================================
+   BLOQUE 2: CONSEJOS DE BIENESTAR (ASIDE)
+   ============================================================ */
+#consejos-bienestar {
+    background-color: #fef9e4;
+    border-left: 12px solid #f4a261;
+    border-radius: 30px;
+    padding: 25px;
+    margin: 40px auto;
+    text-align: left;
+}
+
+.consejo {
+    font-style: italic;
+    font-size: 1rem;
+    background: rgba(255,255,240,0.8);
+    padding: 10px 15px;
+    border-radius: 25px;
+    margin: 12px 0;
+}
+
+/* ============================================================
+   BLOQUE 3: VALORES DEL SISTEMA
+   ============================================================ */
+#valores-sistema {
+    background: #e6f4ea;
+    padding: 20px;
+    border-radius: 30px;
+    margin: 30px 0;
+    text-align: left;
+}

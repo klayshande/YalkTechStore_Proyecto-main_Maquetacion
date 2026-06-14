@@ -1,0 +1,80 @@
+/* ============================================================
+   BLOQUE 1: FORMULARIO DE PAGO ESTILIZADO
+   ============================================================ */
+.seccion-formulario {
+    background: #ffffff;
+    border-radius: 35px;
+    padding: 30px;
+    margin: 30px auto;
+    box-shadow: 0 20px 35px rgba(0,0,0,0.1);
+}
+
+.formulario-pago {
+    background: #fafafa;
+    border-radius: 30px;
+    padding: 25px;
+    box-shadow: none;
+    border: 1px solid #eee;
+    width: 90%;
+}
+
+.campo-texto, .formulario-pago select, .formulario-pago textarea {
+    border-radius: 50px !important;
+    border: 2px solid #e0e0e0;
+    padding: 12px 20px;
+    transition: 0.2s;
+    width: 90%;
+}
+
+.campo-texto:focus, .formulario-pago select:focus, .formulario-pago textarea:focus {
+    border-color: #f4a261;
+    outline: none;
+    box-shadow: 0 0 0 3px rgba(244,162,97,0.2);
+}
+
+.btn-confirmar {
+    background: #f4a261;
+    border-radius: 60px;
+    padding: 14px 30px;
+    font-size: 1.2rem;
+    font-weight: bold;
+    color: white;
+    width: 100%;
+    cursor: pointer;
+    transition: background 0.3s;
+    border: none;
+}
+
+.btn-confirmar:hover {
+    background: #e67e22;
+}
+
+/* ============================================================
+   BLOQUE 2: TABLA DE PRODUCTOS SELECCIONADOS
+   ============================================================ */
+.tabla-carrito {
+    border-collapse: separate;
+    border-spacing: 0 15px;
+    margin: 20px auto;
+}
+.tabla-carrito td, .tabla-carrito th {
+    background: white;
+    padding: 12px;
+    border-radius: 20px;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.05);
+}
+
+/* ============================================================
+   BLOQUE 3: RESUMEN DEL PEDIDO
+   ============================================================ */
+.resumen-pedido {
+    background: #2c3e50;
+    color: white;
+    padding: 20px;
+    border-radius: 30px;
+    margin-top: 30px;
+}
+.resumen-pedido p {
+    color: white;
+    margin: 8px;
+}

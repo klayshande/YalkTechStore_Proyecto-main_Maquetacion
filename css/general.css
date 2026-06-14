@@ -1,0 +1,366 @@
+/* ============================================================
+   BLOQUE 1: CONFIGURACIÓN GENERAL
+   Selector universal, body, fuente, fondo, color e interlineado.
+   ============================================================ */
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body{
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: azure;
+    color: #003366;
+    line-height: 1.6;
+    
+}
+
+/* ============================================================
+   BLOQUE 2: TÍTULOS, PÁRRAFOS Y ENLACES
+   Estilos para h1, h2, h3, p, a y a:hover.
+   ============================================================ */
+
+h1{
+    text-align: center;
+    margin: 20px auto;
+    color:brown;
+    font-size: 36px;
+}
+
+h2{
+    text-align: center;
+    margin: 15px auto;
+    color: #003366;
+    font-size: 28px;
+}
+
+h3{
+    text-align: center;
+    margin: 15px auto;
+    color: #003366;
+    font-size: 22px;
+}
+
+p{
+    width: 90%;
+    margin: 15px auto;
+    text-align: center;
+    line-height: 1.8;
+}
+
+a{
+    color: #003366;
+    text-decoration: none;
+    padding: 8px;
+}
+
+a:hover{
+    background-color: #5BC0EB;
+}
+
+/* ============================================================
+   BLOQUE 3: ELEMENTOS SEMÁNTICOS PRINCIPALES
+   Estilos para header, nav, main, section, article, aside y footer.
+   ============================================================ */
+
+header{
+    background-color: #7fdbff11;
+    text-align: center;
+    padding: 20px;
+}
+
+header p{
+    text-align: center;
+}
+
+nav{
+    background-color: #d1d8db81;
+    padding: 15px;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 10px;
+}
+main{
+    width: 90%;
+    margin: 0 auto;
+    padding: 20px;
+}
+
+section{
+    background-color: #F0FFFF;
+    margin: 20px 0;
+    padding: 20px;
+    border: 1px solid #7fdbff51;
+    text-align: center;
+}
+
+article{
+    background-color: #F0FFFF;
+    margin: 15px 0;
+    padding: 15px;
+    border: 1px solid #ddff7fa8;
+    border-radius: 210px;
+}
+
+aside{
+    background-color: #94ff486c;
+    margin: 15px 0;
+    padding: 15px;
+    border: 1px solid #b9ec00f1;
+    border-radius: 300px;
+}
+
+footer{
+    background-color: #7e7f8047;
+    padding: 20px;
+}
+
+/* ============================================================
+   BLOQUE 4: MENÚ DE NAVEGACIÓN
+   Estilos para nav, nav a y nav a:hover.
+   ============================================================ */
+
+nav a{
+    display: inline-block;
+    background-color: white;
+    color: #0d1910;
+    padding: 10px 15px;
+    margin: 5px;
+    border: 1px solid #a8a8a7;
+    border-radius: 6px;
+    font-weight: bold;
+    text-decoration: none;
+}
+
+nav a:hover{
+    background-color: #5BC0EB;
+    color: #003366;
+}
+
+/* ============================================================
+   BLOQUE 5: CONTENIDO Y SECCIONES
+   Estilos para main, section, article y aside.
+   ============================================================ */
+ main p{
+    text-align: center;
+    background-color: #F0FFFF;
+    color: #003366;
+}
+section article{
+    background-color: #F0FFFF;
+}
+
+section article p{
+    text-align: center;
+}
+
+aside p{
+    text-align: center;
+}
+
+/* ============================================================
+   BLOQUE 6: IMÁGENES Y MULTIMEDIA
+   Estilos para img, figure, figcaption, video, audio e iframe.
+   ============================================================ */
+
+img{
+    display: block;
+    margin: 15px auto;
+    max-width: 100%;
+    height: auto;
+    border: 2px solid #90b40d;
+    border-radius: 6px; 
+}
+
+figure{
+    text-align: center;
+    margin: 2px auto;
+}
+
+figure img{
+    display: block;
+    margin: auto;
+}
+
+figcaption{
+    font-family: monospace;
+    margin-top: 10px;
+    color: #003366;
+    text-align: center;
+}
+iframe{
+    width: 70%;
+    height: 400px;
+    display: block;
+    margin: 40px auto;
+    border: 2px;
+    
+}
+
+/* ============================================================
+   BLOQUE 7: LISTAS
+   Estilos para ul, ol y li.
+   ============================================================ */
+
+ul{
+    margin: 20px 40px;
+    
+}
+
+li{
+    margin: 8px 0;
+    text-align: center;
+    list-style-position: inside;
+
+}
+
+
+/* ============================================================
+   BLOQUE 8: FORMULARIOS
+   Estilos para form, label, input, textarea, select y button.
+   ============================================================ */
+
+form{
+    width: 70%;
+    margin: 20px auto;
+    padding: 20px;
+    background-color: #F0FFFF;
+    border: 1px solid #7fdbff00;
+    box-shadow: 0 8px 20px #18de7b;
+
+}
+
+label{
+    font-weight: bold;
+    color: #003366;
+}
+
+input,
+select,
+textarea{
+    width: 100%;
+    padding: 12px 5px;
+    margin: 8px 0;
+    border-radius: 80px; 
+    border: 1px solid #a8a8a7;
+    font-size: 15px; 
+     margin-top: 5px;
+
+}
+
+textarea{
+    resize: vertical;
+
+}
+
+    
+
+button{
+    background-color: #7FDBFF;
+    color: #003366;
+    padding: 10px 15px;
+    border: 1px solid #003366;
+    border-radius: 60px;
+    cursor: progress;
+    border: none;
+
+}
+
+button:hover{
+    background-color: #5a6351ac;
+}
+
+input:focus,
+select:focus,
+textarea:focus{
+    outline: 2px solid #dba112;
+    border-color: #1b7505;
+}
+
+input:required,
+select:required,
+textarea:required{
+    border-left: 5px solid #dba112;
+}
+
+/* ============================================================
+   BLOQUE 9: TABLAS
+   Estilos para table, thead, tbody, tr, th y td.
+   ============================================================ */
+
+table{
+    width: 100%;
+    border-collapse: collapse;
+    margin: 15px 4px 4px;
+    
+}
+
+thead{
+    background-color: #029fd3;
+}
+
+tbody{
+    background-color: #F0FFFF;
+}
+
+tr{
+    text-align: center;
+}
+
+th{
+    padding: 10px;
+    color: #4b6600;
+}
+
+td{
+    padding: 10px;
+}
+
+/* ============================================================
+   BLOQUE 10: PIE DE PÁGINA
+   Estilos para footer, footer p y footer address.
+   ============================================================ */
+
+
+footer p{
+    text-align: end;
+    color: #003366;
+    border-radius: 6px;
+
+}
+
+footer address{
+    margin-top: 10px;
+    font-style: normal;
+    color: #010304cd;
+    text-align: end;
+}
+/* ============================================================
+   BLOQUE 11: PROGRESS Y METER
+   ============================================================ */
+
+/* Progress */
+progress {
+    width: 300px;
+    height: 25px;
+    accent-color: chartreuse;
+}
+#laptop {
+    accent-color: rgb(59, 62, 56);
+}
+#mouse{
+    accent-color:orange ;
+}
+
+details{
+    background-color: #f4f6f8;
+    padding: 12px;
+    border-radius: 8px;
+    border: 1px solid #dddddd;
+    margin-bottom: 10px;
+}

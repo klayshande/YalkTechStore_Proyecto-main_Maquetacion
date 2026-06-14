@@ -1,0 +1,53 @@
+/* ============================================================
+   BLOQUE 1: CONTENEDOR PRINCIPAL DEL LOGIN
+   ============================================================ */
+#login-container {
+    max-width: 500px;
+    margin: 60px auto;
+    background: white;
+    border-radius: 50px;
+    padding: 30px;
+    box-shadow: 0 20px 40px rgba(0,0,0,0.1);
+}
+
+.form-login {
+    background: white;
+    box-shadow: none;
+    width: 100%;
+    padding: 30px;
+    margin: 60px auto;
+    border-radius: 50px;
+    max-width: 600px;
+
+
+}
+
+.input-login {
+    border-radius: 60px;
+    border: 2px solid #ddd;
+    padding: 14px 20px;
+    width: 90%;
+    font-size: 1rem;
+}
+
+.input-login:focus {
+    border-color: #7FDBFF;
+    outline: none;
+    box-shadow: 0 0 0 3px rgba(127,219,255,0.2);
+}
+
+.btn-ingresar {
+    background: #7FDBFF;
+    border-radius: 60px;
+    padding: 12px;
+    width: 100%;
+    font-weight: bold;
+    font-size: 1.2rem;
+    color: #003366;
+    border: none;
+    cursor: pointer;
+}
+.btn-ingresar:hover {
+    background: #5bc0eb;
+    transform: scale(1.02);
+}

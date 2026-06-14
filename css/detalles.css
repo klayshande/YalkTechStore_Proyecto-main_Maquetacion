@@ -1,0 +1,79 @@
+/* ============================================================
+   BLOQUE 1: DETALLES DE PRODUCTOS (TARJETAS)
+   ============================================================ */
+.tarjeta-detalle {
+    background: white;
+    border-radius: 35px;
+    padding: 25px;
+    margin: 30px 0;
+    box-shadow: 0 12px 25px rgba(0,0,0,0.08);
+    transition: transform 0.2s;
+}
+
+.tarjeta-detalle:hover {
+    transform: translateY(-5px);
+}
+
+.img-detalle {
+    border-radius: 30px;
+    border: 4px solid #f4c542;
+    transition: transform 0.3s;
+}
+.img-detalle:hover {
+    transform: scale(1.02);
+}
+
+.tabla-especificaciones {
+    width: 80%;
+    margin: 20px auto;
+    border-collapse: collapse;
+    background: #f8f9fa;
+    border-radius: 20px;
+    overflow: hidden;
+}
+
+.tabla-especificaciones th {
+    background: #34495e;
+    color: white;
+    padding: 12px;
+}
+.tabla-especificaciones td {
+    padding: 10px;
+    border-bottom: 1px solid #ddd;
+}
+
+/* ============================================================
+   BLOQUE 2: PREGUNTAS DESPLEGABLES (DETAILS)
+   ============================================================ */
+.seccion-preguntas details {
+    background: #f1f9ff;
+    border-radius: 20px;
+    padding: 15px;
+    margin: 15px 0;
+    transition: background 0.2s;
+}
+.seccion-preguntas details[open] {
+    background: #e6f4ff;
+}
+.seccion-preguntas summary {
+    font-weight: bold;
+    color: #a0522d;
+    cursor: pointer;
+}
+
+/* ============================================================
+   BLOQUE 3: UBICACIÓN Y RECOMENDACIONES
+   ============================================================ */
+#ubicacion {
+    background: #e8f0fe;
+    padding: 20px;
+    border-radius: 40px;
+    margin: 20px 0;
+}
+
+.recomendacion-uso p {
+    background: #faf0e6;
+    padding: 10px;
+    border-radius: 30px;
+    margin: 10px auto;
+}
