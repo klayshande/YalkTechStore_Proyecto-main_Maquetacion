@@ -21,6 +21,10 @@
 
 
 }
+#animacion-login iframe {
+    border: none;
+    border-radius: 20px;
+}
 
 .input-login {
     border-radius: 60px;

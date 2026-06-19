@@ -3,224 +3,224 @@
 
 <head>
     <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Inicio - Yalk TechStore</title>
+
+    <!-- Bootstrap CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+
+    <!-- CSS Propio -->
     <link rel="stylesheet" href="../../css/general.css">
     <link rel="stylesheet" href="../../css/index.css">
+
     <link rel="icon" href="/iconos/onlineshopping.ico" type="image/x-ico">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
 </head>
 
-<body style="font-family: cursive;">
+<body>
 
-    <header style="text-align: center;">
+    <div class="container-fluid px-3 px-md-5">
 
-        <table style="text-align: center;">
+        <!-- ===== HEADER (misma tabla) ===== -->
+        <header class="text-center">
+            <table class="mx-auto">
+                <tr>
+                    <td>
+                        <img title="logo Yalk" src="../../img/logoYalk.jpg" alt="Logo Yalk TechStore" width="100">
+                    </td>
+                    <td>
+                        <h1 class="mb-0">Yalk TechStore</h1>
+                        <p class="mb-0">Tienda online enfocada en tecnología y bienestar digital</p>
+                        <main>
+                            <h2>
+                                <div class="Bienvenido"></div>...Bienvenido a Yalk TechStore....
+                            </h2>
+                            <p>Descubre productos tecnológicos modernos diseñados para tu comodidad y productividad.</p>
+                        </main>
+                    </td>
+                </tr>
+            </table>
+        </header>
 
-            <tr>
-
-                <td>
-                    <img title="logo Yalk" src="../../img/logoYalk.jpg" alt="Logo Yalk TechStore" width="100">
-                </td>
-
-                <td>
-
-                    <h1>Yalk TechStore</h1>
-
-                    <p>
-                        Tienda online enfocada en tecnología y bienestar digital
-                    </p>
-                    <main>
-                        <h2>
-                            <div class="Bienvenido"></div>...Bienvenido a Yalk TechStore....
-                        </h2>
-
-                        <p>
-                            Descubre productos tecnológicos modernos
-                            diseñados para tu comodidad y productividad.
-                        </p>
-                    </main>
-                </td>
-
-            </tr>
-
-        </table>
-
-    </header>
-
-    <nav style="text-align: center;">
-        <i class="fa-solid fa-house"></i>
-        <a href="../home/index.html">Inicio</a>-
-        <i class="fa-solid fa-book"></i>
-        <a href="../catalogos/catalogo.html">Catálogo</a>-
-        <i class="fa-solid fa-circle-info"></i>
-        <a href="../detalles/detalles.html">Detalles</a>-
-        <i class="fa-solid fa-cart-shopping"></i>
-        <a href="../checkout/checkout.html">Checkout</a>-
-        <i class="fa-solid fa-circle-user"></i>
-        <a href="../perfiles/perfil.html">Perfil</a>
-    </nav>
+        <!-- ===== ALERT BOOTSTRAP (nuevo) ===== -->
+        <div class="alert alert-warning alert-dismissible fade show mt-3 rounded-4 shadow-sm" role="alert">
+            <i class="fa-solid fa-gift text-warning me-2"></i>
+            <strong>¡Oferta especial!</strong> Laptop Gamer con 15% de descuento por tiempo limitado.
+            <button type="button" class="btn-close" data-bs-dismiss="alert" aria-label="Close"></button>
+        </div>
 
 
-    <hr>
+        <!-- ===== NAV===== -->
+        <nav class="navbar navbar-expand-lg navbar-light bg-light rounded-4 shadow-sm mb-3">
+            <div class="container-fluid">
+                <a class="navbar-brand" href="#">
+                    <img src="../../img/logoYalk.jpg" width="40" class="rounded-circle"> Yalk TechStore
+                </a>
+                <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+                <div class="collapse navbar-collapse" id="navbarNav">
+                    <ul class="navbar-nav mx-auto gap-2">
+                        <li class="nav-item"><a class="nav-link" href="../home/index.html">Inicio</a></li>
+                        <li class="nav-item"><a class="nav-link" href="../catalogos/catalogo.html">Catálogo</a></li>
+                        <li class="nav-item"><a class="nav-link" href="../detalles/detalles.html">Detalles</a></li>
+                        <li class="nav-item"><a class="nav-link" href="../checkout/checkout.html">Checkout</a></li>
+                        <li class="nav-item"><a class="nav-link" href="../perfiles/perfil.html">Perfil</a></li>
+                    </ul>
+                </div>
+            </div>
+        </nav>
 
-    <section  id="productos-destacados" class="seccion-principal">
+        <hr>
 
-        <h2><i class="fa-solid fa-star"></i>
-            Productos Destacados</h2>
+        <!-- ===== CARRUSEL===== -->
+        <section id="carrusel-promociones" class="mb-4">
+            <h2><i class="fa-solid fa-tag"></i> Promociones</h2>
+            <div id="carouselPromociones" class="carousel slide rounded-4 overflow-hidden shadow" data-bs-ride="carousel">
+                <div class="carousel-indicators">
+                    <button type="button" data-bs-target="#carouselPromociones" data-bs-slide-to="0" class="active"></button>
+                    <button type="button" data-bs-target="#carouselPromociones" data-bs-slide-to="1"></button>
+                    <button type="button" data-bs-target="#carouselPromociones" data-bs-slide-to="2"></button>
+                </div>
+                <div class="carousel-inner">
+                    <div class="carousel-item active">
+                        <img src="../../img/laptopErgonomica.jpg" class="d-block w-100 img-fluid" alt="Laptop Gamer" style="max-height: 400px; object-fit: cover;">
+                        <div class="carousel-caption bg-dark bg-opacity-50 rounded-3 p-3">
+                            <h5>Laptop Gamer -15%</h5>
+                            <p>Alto rendimiento y bienestar visual</p>
+                        </div>
+                    </div>
+                    <div class="carousel-item">
+                        <img src="../../img/Monitor.jpg" class="d-block w-100 img-fluid" alt="Monitor" style="max-height: 400px; object-fit: cover;">
+                        <div class="carousel-caption bg-dark bg-opacity-50 rounded-3 p-3">
+                            <h5>Monitor Anti Luz Azul</h5>
+                            <p>Protección visual para largas jornadas</p>
+                        </div>
+                    </div>
+                    <div class="carousel-item">
+                        <img src="../../img/Audifonos.jpg" class="d-block w-100 img-fluid" alt="Audífonos" style="max-height: 400px; object-fit: cover;">
+                        <div class="carousel-caption bg-dark bg-opacity-50 rounded-3 p-3">
+                            <h5>Audífonos Inteligentes</h5>
+                            <p>Cancelación de ruido y sonido envolvente</p>
+                        </div>
+                    </div>
+                </div>
+                <button class="carousel-control-prev" type="button" data-bs-target="#carouselPromociones" data-bs-slide="prev">
+                    <span class="carousel-control-prev-icon"></span>
+                </button>
+                <button class="carousel-control-next" type="button" data-bs-target="#carouselPromociones" data-bs-slide="next">
+                    <span class="carousel-control-next-icon"></span>
+                </button>
+            </div>
+        </section>
 
-        <ul class="lista-tarjetas" type="none">
+        <hr>
 
-            <li class="tarjeta-producto">
-                <article>
-                    <h3>
-                        <i class="fa-solid fa-laptop"></i>
-                        Laptop ergonómica
-                    </h3>
+        <!-- ===== PRODUCTOS DESTACADOS ===== -->
+        <section id="productos-destacados" class="seccion-principal">
+            <h2><i class="fa-solid fa-star"></i> Productos Destacados</h2>
 
-                    <img class="img-tarjeta" title="Laptop" src="../../img/laptopErgonomica.jpg" alt="Laptop ergonomica" width="250"
-                        height="250">
+            <ul class="lista-tarjetas" type="none">
+                <!-- Producto 1 -->
+                <li class="tarjeta-producto">
+                    <article>
+                        <h3><i class="fa-solid fa-laptop"></i> Laptop ergonómica</h3>
+                        <img class="img-tarjeta" title="Laptop" src="../../img/laptopErgonomica.jpg" alt="Laptop ergonomica" width="250" height="250">
+                        <p class="descripcion-corta">Laptop diseñada para comodidad y productividad.</p>
+                    </article>
+                </li>
+                <progress class="barra-progreso" title="70% Compra" value="70" max="100" id="laptop"></progress>
+                <span class="span">70%</span>
+                <br>
 
-                    <p class="descripcion-corta">
-                        Laptop diseñada para comodidad y productividad.
-                    </p>
-                </article>
-            </li>
-            <progress  class="barra-progreso" title="70% Compra" value="70" max="100" id="laptop"></progress>
-            <span class="span">70%</span>
+                <!-- Producto 2 -->
+                <li class="tarjeta-producto">
+                    <article>
+                        <h3><i class="fa-solid fa-desktop"></i> Monitor anti luz azul</h3>
+                        <img class="img-tarjeta" title="Monitor" src="../../img/Monitor.jpg" alt="Monitor" width="250" height="250">
+                        <p class="descripcion-corta">Reduce la fatiga visual y mejora la experiencia.</p>
+                    </article>
+                </li>
+                <progress class="barra-progreso" title="50% Compra" value="50" max="100" id="monitor"></progress>
+                <span class="span">50%</span>
+                <br>
 
-            <br>
+                <!-- Producto 3 -->
+                <li class="tarjeta-producto">
+                    <article>
+                        <h3><i class="fa-solid fa-chair"></i> Silla Gamer</h3>
+                        <img class="img-tarjeta" title="Silla Gamer" src="../../img/SillaGamer.jpg" alt="Silla Gamer" width="250" height="250">
+                        <p class="descripcion-corta">Silla ergonómica para largas sesiones de trabajo o juego.</p>
+                    </article>
+                </li>
+                <progress class="barra-progreso" title="80% Compra" value="80" max="100" id="silla"></progress>
+                <span class="span">80%</span>
+                <br>
 
-            <li class="tarjeta-producto">
-                <article>
-                    <h3>
-                        <i class="fa-solid fa-desktop"></i>
-                        Monitor anti luz azul
-                    </h3>
+                <!-- Producto 4 -->
+                <li class="tarjeta-producto">
+                    <article>
+                        <h3><i class="fa-solid fa-mouse"></i> Mouse inalámbrico</h3>
+                        <img class="img-tarjeta" title="Mouse" src="../../img/Mouse.jpg" alt="Mouse" width="250" height="250">
+                        <p class="descripcion-corta">Mouse moderno y cómodo para oficina o gaming.</p>
+                    </article>
+                </li>
+                <progress class="barra-progreso" title="40% Compra" value="40" max="100" id="mouse"></progress>
+                <span class="span">40%</span>
+                <br>
 
-                    <img  class="img-tarjeta" title="Monitor" src="../../img/Monitor.jpg" alt="Monitor" width="250" height="250">
+                <!-- Producto 5 -->
+                <li class="tarjeta-producto">
+                    <article>
+                        <h3><i class="fa-solid fa-headphones"></i> Audífonos inteligentes</h3>
+                        <img class="img-tarjeta" title="Audífonos" src="../../img/Audifonos.jpg" alt="Audifonos" width="250" height="250">
+                        <p class="descripcion-corta">Sonido de alta calidad y cancelación de ruido.</p>
+                    </article>
+                </li>
+                <progress class="barra-progreso" title="70% Compra" value="70" max="100" id="audifonos"></progress>
+                <span class="span">70%</span>
+            </ul>
+        </section>
 
-                    <p class="descripcion-corta">
-                        Reduce la fatiga visual y mejora la experiencia.
-                    </p>
-                </article>
-            </li>
-            <progress  class="barra-progreso" title="50% Compra" value="50" max="100" id="monitor"></progress>
-            <span class="span">50%</span>
-            <br>
+        <hr>
 
-            <li class="tarjeta-producto">
-                <article>
-                    <h3>
-                        <i class="fa-solid fa-chair"></i>
-                        Silla Gamer
-                    </h3>
+        <!-- ===== VALORES Y CONSEJOS (con Grid de Bootstrap) ===== -->
+        <div class="row g-4">
+            <div class="col-md-6">
+                <section id="valores-sistema" class="h-100 p-3 rounded-4">
+                    <h2><i class="fa-solid fa-scale-balanced"></i> Valores del Sistema</h2>
+                    <ul class="list-unstyled">
+                        <li class="badge bg-success bg-opacity-75 p-3 rounded-pill d-block mb-2">Salud digital</li>
+                        <li class="badge bg-success bg-opacity-75 p-3 rounded-pill d-block mb-2">Seguridad tecnológica</li>
+                        <li class="badge bg-success bg-opacity-75 p-3 rounded-pill d-block mb-2">Asesoría personalizada</li>
+                    </ul>
+                </section>
+            </div>
+            <div class="col-md-6">
+                <section id="consejos-bienestar" class="h-100 p-3 rounded-4">
+                    <h2><i class="fa-solid fa-leaf"></i> Consejos de Bienestar</h2>
+                    <ul class="list-unstyled">
+                        <li class="p-2 mb-2 bg-white rounded-4 shadow-sm">Descansa la vista cada 20 minutos y mantén una postura correcta.</li>
+                        <li class="p-2 mb-2 bg-white rounded-4 shadow-sm">Usa monitores con filtro de luz azul para reducir la fatiga visual.</li>
+                        <li class="p-2 mb-2 bg-white rounded-4 shadow-sm">Mantén una distancia adecuada entre tus ojos y la pantalla.</li>
+                        <li class="p-2 mb-2 bg-white rounded-4 shadow-sm">Utiliza sillas ergonómicas para evitar dolores de espalda.</li>
+                    </ul>
+                </section>
+            </div>
+        </div>
 
-                    <img class="img-tarjeta" title="Silla Gamer" src="../../img/SillaGamer.jpg" alt="Silla Gamer" width="250" height="250">
+        <hr>
 
-                    <p class="descripcion-corta">
-                        Silla ergonómica para largas sesiones de trabajo o juego.
-                    </p>
-                </article>
-            </li>
-            <progress  class="barra-progreso" title="80% Compra" value="80" max="100" id="silla"></progress>
-            <span class="span">80%</span>
+        <!-- ===== FOOTER ===== -->
+        <footer class="text-end">
+            <p>&copy; Yalk TechStore 2026</p>
+            <p>&raquo; Creado por Klay Manzanillas</p>
+        </footer>
 
+    </div> <!-- Fin container-fluid -->
 
-            <br>
-
-            <li class="tarjeta-producto">
-                <article>
-                    <h3>
-                        <i class="fa-solid fa-mouse"></i>
-                        Mouse inalámbrico
-                    </h3>
-
-                    <img class="img-tarjeta" title="Mouse" src="../../img/Mouse.jpg" alt="Mouse" width="250" height="250">
-
-                    <p class="descripcion-corta">
-                        Mouse moderno y cómodo para oficina o gaming.
-                    </p>
-                </article>
-            </li>
-            <progress  class="barra-progreso" title="40% Compra" value="40" max="100" id="mouse"></progress>
-            <span class="span">40%</span>
-
-            <br>
-
-            <li class="tarjeta-producto">
-                <article>
-                    <h3>
-                        <i class="fa-solid fa-headphones"></i>
-                        Audífonos inteligentes
-                    </h3>
-
-                    <img class="img-tarjeta" title="Audífonos" src="../../img/Audifonos.jpg" alt="Audifonos" width="250" height="250">
-
-                    <p class="descripcion-corta">
-                        Sonido de alta calidad y cancelación de ruido.
-                    </p>
-                </article>
-            </li>
-            <progress  class="barra-progreso" title="70% Compra" value="70" max="100" id="audifonos">
-
-            </progress>
-            <span class="span">70%</span>
-
-
-        </ul>
-
-    </section>
-    <hr>
-
-    <section id="valores-sistema">
-
-        <h2>
-            <i class="fa-solid fa-scale-balanced"></i>
-            Valores del Sistema
-        </h2>
-
-        <ul>
-            <li>Salud digital</li>
-            <li>Seguridad tecnológica</li>
-            <li>Asesoría personalizada</li>
-        </ul>
-
-    </section>
-
-    <hr>
-
-    <section id="consejos-bienestar" class="seccion-lateral">
-        <aside>
-            <h2>
-                <i class=" fa-solid fa-leaf"></i>
-                Consejos de Bienestar
-            </h2>
-            <p>
-                Descansa la vista cada 20 minutos y mantén una postura correcta.
-            </p>
-            <p>
-                Usa monitores con filtro de luz azul para reducir la fatiga visual.
-            </p>
-
-            <p>
-                Mantén una distancia adecuada entre tus ojos y la pantalla.
-            </p>
-
-            <p>
-                Utiliza sillas ergonómicas para evitar dolores de espalda.
-            </p>
-        </aside>
-
-    </section>
-
-    <hr>
-
-    <footer style="text-align: end;">
-
-        <p>&copy; Yalk TechStore 2026 </p>
-        <p>&raquo; Creado por Klay Manzanillas</p>
-
-    </footer>
+    <!-- Bootstrap JS -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
 
 </body>
 
